@@ -1,20 +1,51 @@
+
 {
   "version": 1,
   "announcements": [
     {
-      "id": "update-001",
-      "type": "update",
-      "title": "نسخه جدید منتشر شد!",
-      "subtitle": "امکانات تازه برای مدیریت بهتر فروشگاه",
-      "message": "در این نسخه امکانات جدیدی برای مدیریت فروش و یادآوری سرویس خودروها اضافه شده است.",
-      "imageUrl": "https://example.com/images/update-banner.webp",
-      "icon": "sparkles",
+      "id": "welcome-001",
+      "type": "announcement",
+      "title": "به فروشگاه خوش آمدید",
+      "subtitle": "از همراهی شما سپاسگزاریم",
+      "message": "امیدواریم این برنامه مدیریت فروشگاه و ارتباط با مشتریان را برای شما آسان‌تر کند.",
+      "icon": "store",
       "theme": "blue",
-      "buttonText": "مشاهده تغییرات",
-      "url": "https://example.com/changelog",
+      "imageUrl": null,
+      "buttonText": null,
+      "url": null,
       "publishedAt": "2026-12-04T00:00:00.000Z",
       "expiresAt": null,
       "isPinned": true
+    },
+    {
+      "id": "update-001",
+      "type": "update",
+      "title": "امکانات جدید در راه است",
+      "subtitle": "همیشه در حال بهتر شدن",
+      "message": "به‌زودی امکانات جدیدی برای مدیریت فروشگاه به برنامه اضافه خواهد شد.",
+      "icon": "sparkles",
+      "theme": "purple",
+      "imageUrl": null,
+      "buttonText": "مشاهده جزئیات",
+      "url": "https://example.com",
+      "publishedAt": "2026-12-03T00:00:00.000Z",
+      "expiresAt": null,
+      "isPinned": false
+    },
+    {
+      "id": "promotion-001",
+      "type": "promotion",
+      "title": "یک پیشنهاد ویژه!",
+      "subtitle": "فرصتی برای آشنایی با خدمات ما",
+      "message": "برای اطلاع از پیشنهادهای ویژه و امکانات جدید، جزئیات را مشاهده کنید.",
+      "icon": "gift",
+      "theme": "orange",
+      "imageUrl": null,
+      "buttonText": "اطلاعات بیشتر",
+      "url": "https://example.com",
+      "publishedAt": "2026-12-02T00:00:00.000Z",
+      "expiresAt": "2026-12-31T23:59:59.000Z",
+      "isPinned": false
     }
   ]
 }
