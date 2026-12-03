@@ -2,12 +2,19 @@
   "version": 1,
   "announcements": [
     {
-      "id": "welcome-001",
-      "title": "به فروشگاه خوش آمدید",
-      "message": "از برنامه ما برای مدیریت فروشگاه خود استفاده کنید.",
-      "url": null,
+      "id": "update-001",
+      "type": "update",
+      "title": "نسخه جدید منتشر شد!",
+      "subtitle": "امکانات تازه برای مدیریت بهتر فروشگاه",
+      "message": "در این نسخه امکانات جدیدی برای مدیریت فروش و یادآوری سرویس خودروها اضافه شده است.",
+      "imageUrl": "https://example.com/images/update-banner.webp",
+      "icon": "sparkles",
+      "theme": "blue",
+      "buttonText": "مشاهده تغییرات",
+      "url": "https://example.com/changelog",
       "publishedAt": "2026-12-04T00:00:00.000Z",
-      "expiresAt": null
+      "expiresAt": null,
+      "isPinned": true
     }
   ]
 }
