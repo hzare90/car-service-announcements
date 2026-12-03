@@ -1,0 +1,13 @@
+{
+  "version": 1,
+  "announcements": [
+    {
+      "id": "welcome-001",
+      "title": "به فروشگاه خوش آمدید",
+      "message": "از برنامه ما برای مدیریت فروشگاه خود استفاده کنید.",
+      "url": null,
+      "publishedAt": "2026-12-04T00:00:00.000Z",
+      "expiresAt": null
+    }
+  ]
+}
