@@ -10,9 +10,9 @@
       "message": "امیدواریم این برنامه مدیریت فروشگاه و ارتباط با مشتریان را برای شما آسان‌تر کند.",
       "icon": "store",
       "theme": "blue",
-      "imageUrl": null,
+      "imageUrl": "https://placehold.co/800x200",
       "buttonText": null,
-      "url": "https://placehold.co/800x200",
+      "url": null,
       "publishedAt": "2026-12-04T00:00:00.000Z",
       "expiresAt": null,
       "isPinned": true
